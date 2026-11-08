@@ -1,7 +1,7 @@
 # Ahmed Gamal
 
 ### Hi there 👋
-I’m a **Software Quality Assurance Engineer** with over 2 years of experience delivering high-quality software through both Manual and Automated testing. Currently at SmartlyTech, I lead efforts in test case design, defect tracking, and test automation using Selenium, Appium, and API testing tools.
+I’m a **Software Quality Assurance Engineer** with over 4 years of experience delivering high-quality software through both Manual and Automated testing. Currently at SmartlyTech, I lead efforts in test case design, defect tracking, and test automation using Selenium, Appium, and API testing tools.
 My ISTQB® Foundation Certification backs up my understanding of testing frameworks and methodologies. With a unique background in Law, I bring a sharp analytical mindset, attention to detail, and risk awareness to QC processes.
 I’ve worked on diverse systems (Hospitality, Fintech, Banking System, E-learning, Logistics, HR, ERP, e-commerce, mobile apps) and thrive in cross-functional teams. I’m now looking for opportunities—especially remote or international roles—where I can contribute to building robust, user-centered software products.
 
