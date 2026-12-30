@@ -47,6 +47,55 @@ Senior QA Engineer with **5+ years** of experience across healthcare and lab man
   <img src="https://img.shields.io/badge/TestRail-65C179?style=for-the-badge&logo=testrail&logoColor=white" alt="TestRail" />
 </p>
 
+## 🚀 Projects
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 CVAS web automation</h3>
+      Automated UI suite for a laboratory management platform, built with my team at Qortova. Covers data review, reports, billing, the client portal and user management, using page objects with separate step and test layers.<br/><br/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
+      <img src="https://img.shields.io/badge/NUnit-22A045?style=flat-square" alt="NUnit" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ k6 performance toolkit</h3>
+      Load, stress, spike and concurrency tests for web pages, login and data review flows. Includes environment comparison, browser-level measurements and a small web UI to run tests and read reports.<br/><br/>
+      <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white" alt="k6" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square" alt="PowerShell" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Lab sample submission app</h3>
+      Cross-platform mobile app for submitting and tracking lab samples. I worked on the sample submission flow, its performance, data sync and account status handling.<br/><br/>
+      <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square" alt="Avalonia" />
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
+      <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square" alt="xUnit" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>📷 Camera and scanning app</h3>
+      .NET MAUI app for capturing images and scanning barcodes. I worked on login and authentication, environment switching and scan behavior.<br/><br/>
+      <img src="https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET MAUI" />
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>🔒 These four are company work, so the repositories are private.</sub></p>
+
+**More products I have tested**
+
+| Company | Products | Testing | Test cases |
+|---|---|---|---|
+| **Qortova** | CVAS (lab management), TUT (ride-hailing), StudyBuddy (AI learning platform), a computer-vision chess analysis system, ACMA, CAMS | Automation with Selenium, Playwright and Appium, plus performance and security | 17,800+, with 11,000+ automated |
+| **Al Ahram** | Btakka (AI interior design, web and mobile) | Manual, API, performance and security | 1,500 |
+| **Smartly** | 8+ web, mobile and backend projects, including payment gateways | Automation, API, performance and security | 9,020, with 6,000 automated |
+| **Micro Engineering** | Auto Car (autonomous vehicles), HR Management, Time Tracking | Automation with Selenium, performance and security | 6,765, with 4,010 automated |
+
 ## 💼 Experience
 
 | | Role | Company | Highlights |
