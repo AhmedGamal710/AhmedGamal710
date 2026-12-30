@@ -70,7 +70,8 @@ Senior QA Engineer with **5+ years** of experience across healthcare and lab man
   <tr>
     <td width="50%" valign="top">
       <h3>📱 Lab sample submission app</h3>
-      Cross-platform mobile app for submitting and tracking lab samples. I worked on the sample submission flow, its performance, data sync and account status handling.<br/><br/>
+      Cross-platform mobile app for submitting and tracking lab samples. I worked on the sample submission flow, its performance, data sync and account status handling, with mobile testing in Appium.<br/><br/>
+      <img src="https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white" alt="Appium" />
       <img src="https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square" alt="Avalonia" />
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#" />
       <img src="https://img.shields.io/badge/xUnit-5C2D91?style=flat-square" alt="xUnit" />
@@ -87,14 +88,97 @@ Senior QA Engineer with **5+ years** of experience across healthcare and lab man
 
 <p align="center"><sub>🔒 These four are company work, so the repositories are private.</sub></p>
 
-**More products I have tested**
+### More projects I have tested
 
-| Company | Products | Testing | Test cases |
-|---|---|---|---|
-| **Qortova** | CVAS (lab management), TUT (ride-hailing), StudyBuddy (AI learning platform), a computer-vision chess analysis system, ACMA, CAMS | Automation with Selenium, Playwright and Appium, plus performance and security | 17,800+, with 11,000+ automated |
-| **Al Ahram** | Btakka (AI interior design, web and mobile) | Manual, API, performance and security | 1,500 |
-| **Smartly** | 8+ web, mobile and backend projects, including payment gateways | Automation, API, performance and security | 9,020, with 6,000 automated |
-| **Micro Engineering** | Auto Car (autonomous vehicles), HR Management, Time Tracking | Automation with Selenium, performance and security | 6,765, with 4,010 automated |
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🚕 TUT</h4>
+      <sub>Qortova</sub><br/>
+      Ride-hailing platform. One of the six products I lead QA for.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>📚 StudyBuddy</h4>
+      <sub>Qortova</sub><br/>
+      AI-powered learning platform.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>♟️ Chess analysis system</h4>
+      <sub>Qortova</sub><br/>
+      Computer-vision system that analyzes chess games.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛋️ Btakka</h4>
+      <sub>Al Ahram</sub><br/>
+      AI interior design platform on web and mobile. 1,500 test cases covering AI design workflows and cost estimation.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+      <img src="https://img.shields.io/badge/API-0A66C2?style=flat-square" alt="API testing" />
+      <img src="https://img.shields.io/badge/Performance-F46800?style=flat-square" alt="Performance testing" />
+      <img src="https://img.shields.io/badge/Security-B62324?style=flat-square" alt="Security testing" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🚗 Auto Car</h4>
+      <sub>Micro Engineering</sub><br/>
+      Large-scale autonomous vehicle platform. Tested driving scenarios, object recognition and traffic-rule compliance.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+      <img src="https://img.shields.io/badge/Performance-F46800?style=flat-square" alt="Performance testing" />
+      <img src="https://img.shields.io/badge/Security-B62324?style=flat-square" alt="Security testing" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>💳 Payment gateways</h4>
+      <sub>Smartly</sub><br/>
+      Security testing for multiple payment gateways, checking transaction integrity and financial workflows.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+      <img src="https://img.shields.io/badge/Security-B62324?style=flat-square" alt="Security testing" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>👥 HR Management</h4>
+      <sub>Micro Engineering</sub><br/>
+      Enterprise HR system.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>⏱️ Time Tracking</h4>
+      <sub>Micro Engineering</sub><br/>
+      Enterprise time tracking system.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔷 ACMA</h4>
+      <sub>Qortova</sub><br/>
+      One of the six products I lead QA for.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔶 CAMS</h4>
+      <sub>Qortova</sub><br/>
+      One of the six products I lead QA for.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🧩 8+ web, mobile and backend projects</h4>
+      <sub>Smartly</sub><br/>
+      Led QA across parallel projects with 9,020 test cases, 6,000 of them automated, and rolled out a company-wide testing process.<br/><br/>
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+      <img src="https://img.shields.io/badge/API-0A66C2?style=flat-square" alt="API testing" />
+      <img src="https://img.shields.io/badge/Performance-F46800?style=flat-square" alt="Performance testing" />
+      <img src="https://img.shields.io/badge/Security-B62324?style=flat-square" alt="Security testing" />
+    </td>
+  </tr>
+</table>
 
 ## 💼 Experience
 
