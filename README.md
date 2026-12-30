@@ -1,46 +1,66 @@
-# Ahmed Gamal
+# Ahmed Gamal Mohamed
 
-### Hi there 👋
-I’m a **Software Quality Assurance Engineer** with over 4 years of experience delivering high-quality software through both Manual and Automated testing. Currently at SmartlyTech, I lead efforts in test case design, defect tracking, and test automation using Selenium, Appium, and API testing tools.
-My ISTQB® Foundation Certification backs up my understanding of testing frameworks and methodologies. With a unique background in Law, I bring a sharp analytical mindset, attention to detail, and risk awareness to QC processes.
-I’ve worked on diverse systems (Hospitality, Fintech, Banking System, E-learning, Logistics, HR, ERP, e-commerce, mobile apps) and thrive in cross-functional teams. I’m now looking for opportunities—especially remote or international roles—where I can contribute to building robust, user-centered software products.
+### Senior QA Engineer
 
-🧰 Tools: Selenium | Appium | Rest Assured | Postman | C# | SQL | JIRA | TestRail
-<br />
-🌍 Open to: Remote | Full-time | Freelance QC roles
-<br />
-🌱 Actively pursuing: Cypress | ISTQB Advanced | Test Automation Strategy | Testing Leadership
+Results-driven **Senior QA Engineer** with **5+ years** of experience leading quality assurance across healthcare/lab-management, fintech, e-commerce, ride-hailing, education, and AI-driven platforms.
 
-<br />
+Currently at **Qortova**, I lead QA across multiple concurrent products, build scalable automation coverage, and mentor QA engineers.
 
-### Technical Skills:
-- **Languages:** SQL, Java, JavaScript, C++
-- **Testing Types:** Manual Testing, Automated Testing, API Testing, Mobile Testing, Web Testing, Regression Testing, Performance Testing
-- **Tools:** Selenium WebDriver, Appium, JIRA, TestRail, Jenkins
-- **Methodologies:** Agile, Scrum, TDD
-- **Version Control:** Git
+- Cut production defect rates from over 30% to under 2%
+- Grew automated test coverage past 60%
+- Reduced regression cycle time by over 60%
 
-<p align="center">
-   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=1" width="620">
-</p>
+## Professional Experience
 
-<p align="center">
-   <img width="400" src="https://i2.wp.com/allhtaccess.info/wp-content/uploads/2018/03/programming.gif?fit=1281%2C716&ssl=1" />
-   <img src="https://github.com/lucasrmagalhaes/lucasrmagalhaes/blob/master/assets/days.gif" title="day++" width="400" align="right" alt="Routine">
-</p>
+### Senior QA Engineer — Qortova | Sep 2025 – Present
+- Lead QA across 6 concurrent products, including CVAS, ACMA, TUT, CAMS, StudyBuddy, and a computer-vision chess analysis system, spanning 17,800+ test cases.
+- Grew automated coverage to roughly 63% (11,000+ automated cases) using Selenium, Appium, and Playwright.
+- Reduced regression cycle time by over 60%, from 5 days to 1.5–2 days.
+- Lead and mentor a 6-person QA team.
+- Drove resolution of critical security vulnerabilities in CVAS.
 
-<br/>
+### Senior QA Engineer (Part-Time) — Al Ahram | Apr 2025 – Aug 2026
+- Tested Btakka, an AI-powered interior design platform across web and mobile, with 1,500 test cases.
+- Performed Manual, API, Performance, and Security testing.
 
-<p align="center">
-   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=1" width="620">
-</p>
+### Senior QA/QC Engineer — Smartly | Aug 2024 – Oct 2025
+- Led QA across 8+ parallel projects totaling 9,020 test cases, with roughly 66% automated.
+- Defined a company-wide QA testing process.
+- Conducted security testing for multiple payment gateways.
 
-<h3 align="left">🤝 Connect with me:</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-gamal-199a161a4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="25" width="40" /></a>
-  <a href="https://codeforces.com/profile/ahmed.gamal007" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="codeforces" height="40" width="40" /></a>
-  <a href="https://leetcode.com/Fx_Jimmy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/jimmy_ag7/" target="blank"><img align="center" src="https://www.svgrepo.com/show/343562/instagram-social-media-network-communication-interaction-connection.svg" alt="instagram" height="40" width="30" /></a>
-  <a href="https://www.facebook.com/profile.php?id=100006540690109" target="blank"><img align="center" src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="facebook" height="30" width="40" /></a>
-  <a href="mailto:aahmedgamal7100@gmail.com" target="blank"><img align="center" src="https://www.svgrepo.com/show/452213/gmail.svg" alt="gmail" height="30" width="40" /></a>
-</p>
+### Software QC Engineer — Micro Engineering | Mar 2023 – Oct 2024
+- Validated enterprise systems and Auto Car, covering 6,765 test cases with roughly 59% automated via Selenium.
+
+### Software Engineer — Agillo | Nov 2021 – Mar 2023
+- Developed web applications using React.js, Next.js, Tailwind CSS, and Storybook.
+
+## Technical Skills
+
+- **Testing:** Manual, Automation, API, Performance, Security
+- **Automation & Tools:** Selenium WebDriver, Playwright, Appium, Postman, REST Assured, Jenkins, JIRA, TestRail, Git
+- **Performance:** JMeter, k6, LoadRunner
+- **Languages:** Java, JavaScript, C#, C++, Python, SQL
+- **Databases:** MySQL, MongoDB
+- **Methodologies:** Agile, Scrum, SAFe, BDD, SDLC
+
+## Certifications
+
+- ISTQB Certified Tester Foundation Level (CTFL) v4
+- ISTQB Certified Agile Tester (CTFL-AT)
+- CTAL-TAE: Test Automation Engineering
+- CT-PT: Performance Testing
+- CT-MAT: Mobile Application Testing
+- CT-GenAI: Testing with Generative AI
+
+## Automation Portfolio
+
+Test automation frameworks are published on [github.com/ahmedgamalQA](https://github.com/ahmedgamalQA):
+
+- Selenium + Cucumber web frameworks
+- REST Assured API framework
+- Appium mobile framework
+
+## Connect
+
+- LinkedIn: [ahmed-gamal-199a161a4](https://www.linkedin.com/in/ahmed-gamal-199a161a4)
+- QA GitHub: [ahmedgamalQA](https://github.com/ahmedgamalQA)
