@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Ship with confidence">
+<style>.w1{animation:w 10s linear infinite}.w2{animation:w 7s linear infinite}@keyframes w{to{transform:translateX(-450px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset=".5" stop-color="#E8B84A"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+<clipPath id="f"><rect width="900" height="130" rx="18"/></clipPath></defs>
+<g clip-path="url(#f)"><rect width="900" height="130" fill="#0B1410"/>
+<path class="w1" d="M0 88 q112.5 -28 225 0 t225 0 q112.5 -28 225 0 t225 0 q112.5 -28 225 0 t225 0 V130 H0 Z" fill="url(#g)" opacity=".2"/>
+<path class="w2" d="M0 100 q112.5 -22 225 0 t225 0 q112.5 -22 225 0 t225 0 q112.5 -22 225 0 t225 0 V130 H0 Z" fill="url(#g)" opacity=".34"/>
+<text x="450" y="52" font-size="16" fill="#F3F6F1" text-anchor="middle" letter-spacing="2.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">TESTED. AUTOMATED. READY TO SHIP.</text>
+</g></svg>
